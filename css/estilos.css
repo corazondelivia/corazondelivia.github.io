@@ -63,7 +63,7 @@ mark { background: #fff; color: var(--coral-oscuro); font-weight: 700; padding: 
 .nube::before, .nube::after { content: ""; position: absolute; border-radius: 50%; background: #fff; }
 .nube::before { width: 58px; height: 58px; left: 22px; top: -28px; }
 .nube::after { width: 42px; height: 42px; right: 24px; top: -18px; }
-.nube-a { right: -46px; top: 250px; }
+.nube-a { right: -46px; top: 725px; }
 .nube-b { left: -64px; top: 46%; }
 @keyframes latido { 0%, 30%, 100% { transform: scale(1); } 10%, 22% { transform: scale(1.06); } 16% { transform: scale(1); } }
 
@@ -178,7 +178,7 @@ footer p { margin: 0 auto; max-width: 70ch; text-align: center; }
   .portada { display: grid; grid-template-columns: 1fr 1.15fr; gap: 48px; align-items: center; padding: 60px max(5vw, calc((100% - 1160px) / 2)) 110px; }
   .tele { margin-top: 130px; }
   .nube-a { right: 5%; top: 60px; }
-  .nube-b { left: 34%; top: 60px; }
+  .nube-b { left: 42%; top: 60px; }
   .dos:not(.dos-chico) { grid-template-columns: 1fr 1fr; gap: 56px; }
   .arriba:not(.dos-chico) { gap: 32px; align-items: start; }
   .pasos { grid-template-columns: repeat(4, 1fr); }
