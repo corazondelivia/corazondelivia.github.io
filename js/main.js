@@ -67,6 +67,7 @@ if (id) {
   v.title = "Video de Livia";
   v.allow = "encrypted-media; picture-in-picture; fullscreen";
   v.referrerPolicy = "strict-origin-when-cross-origin";
+  document.getElementById("video").classList.remove("con-fotos");
   document.getElementById("video").replaceChildren(v);
 }
 

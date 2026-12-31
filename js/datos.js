@@ -14,7 +14,7 @@ const DATOS = {
   mail: "corazondelivia@gmail.com",
 
   // --- Video de YouTube: pegá el link completo entre las comillas.
-  //     Si queda vacío, se ve una foto ---
+  //     Si queda vacío, se ven dos fotos ---
   video: "",
 
   // --- Link definitivo de la página  ---
