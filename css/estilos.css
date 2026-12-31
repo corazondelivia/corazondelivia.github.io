@@ -15,7 +15,7 @@
 /* ===== BASE ===== */
 * { box-sizing: border-box; min-width: 0; }
 html { scroll-behavior: smooth; }
-body { margin: 0; background: var(--crema); color: var(--azul); font: 18px/1.6 "Nunito", system-ui, sans-serif; color-scheme: light; overflow-x: clip; }
+body { margin: 0; background: var(--crema); color: var(--azul); font: 500 19px/1.6 "Nunito", system-ui, sans-serif; color-scheme: light; overflow-x: clip; }
 h1, h2 { font-family: "Baloo 2", "Nunito", sans-serif; font-weight: 800; line-height: 1.05; margin: 0; text-wrap: balance; }
 h1 { font-size: clamp(42px, 8vw, 68px); }
 h2 { font-size: clamp(32px, 5vw, 46px); }
@@ -37,7 +37,7 @@ mark { background: #fff; color: var(--coral-oscuro); font-weight: 700; padding: 
 .portada-texto { max-width: 560px; }
 .portada-texto p { font-size: 20px; }
 /* Mención rápida del accidente de la mamá: lleva a su sección */
-.mencion { display: flex; align-items: center; gap: 14px; margin-top: 18px; padding: 10px 18px 10px 10px; background: #fff; border-radius: 24px; box-shadow: 0 5px 0 #8FC3DE; color: var(--azul); text-decoration: none; font-size: 17px; line-height: 1.35; max-width: 534px; }
+.mencion { display: flex; align-items: center; gap: 14px; margin-top: 18px; padding: 10px 18px 10px 10px; background: #fff; border-radius: 24px; box-shadow: 0 5px 0 #8FC3DE; color: var(--azul); text-decoration: none; font-size: 18px; line-height: 1.35; max-width: 534px; }
 .mencion img { flex: none; width: 60px; height: 60px; border-radius: 50%; object-fit: cover; object-position: 50% 45%; }
 .mencion:focus-visible { outline: 4px solid var(--azul); outline-offset: 3px; }
 /* Botones + foto redonda de cuando era bebé */
@@ -133,9 +133,9 @@ figcaption b { font: 700 20px/1.2 "Baloo 2", sans-serif; }
 .amarillo .tarjeta { box-shadow: 0 8px 0 #DDA51E; }
 .amarillo .marco { padding-top: 60px; }
 .dato { display: grid; grid-template-columns: 1fr auto; gap: 0 12px; align-items: center; padding: 14px 0; border-bottom: 2px dashed #F3DFB4; }
-.dato span { grid-column: 1 / -1; font-size: 16px; }
+.dato span { grid-column: 1 / -1; font-size: 17px; }
 .dato b { font: 700 22px/1.25 "Baloo 2", sans-serif; overflow-wrap: anywhere; }
-.dato small { grid-column: 1 / -1; font-size: 16px; line-height: 1.45; margin-top: 4px; }
+.dato small { grid-column: 1 / -1; font-size: 17px; line-height: 1.45; margin-top: 4px; }
 .copiar { min-height: 48px; min-width: 104px; padding: 8px 16px; border: 0; border-radius: 999px; background: var(--amarillo); color: var(--azul); font: 700 18px/1.1 "Baloo 2", sans-serif; cursor: pointer; }
 .copiar:focus-visible, summary:focus-visible { outline: 4px solid var(--azul); outline-offset: 3px; }
 .aviso { min-height: 1.6em; font-weight: 700; }
@@ -159,7 +159,7 @@ figcaption b { font: 700 20px/1.2 "Baloo 2", sans-serif; }
 .flotante { position: fixed; z-index: 5; left: 16px; right: 16px; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); transition: transform .25s, visibility .25s; }
 .escondido { transform: translateY(150%); visibility: hidden; }
 
-footer { background: var(--azul); color: #fff; padding: 32px 20px 40px; font-size: 16px; }
+footer { background: var(--azul); color: #fff; padding: 32px 20px 40px; font-size: 17px; }
 footer p { margin: 0 auto; max-width: 70ch; text-align: center; }
 
 /* ===== PANTALLAS MÁS ANCHAS ===== */
