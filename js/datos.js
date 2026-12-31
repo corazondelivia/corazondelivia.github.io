@@ -1,0 +1,39 @@
+/* ============================================================
+   ESTE ES EL ARCHIVO QUE VAS A TOCAR PARA ACTUALIZAR LA PÁGINA
+   Reglas: no borres comillas ni comas. Cambiá solo lo que está
+   entre comillas. Después de guardar, abrí la página y revisá.
+   ============================================================ */
+const DATOS = {
+  // --- Datos para donar ---
+  alias: "livia.corazon",
+  cvu: "0000003100010459867569",
+  titular: "Natalia Romina Rojas",
+  mercadoPago: "https://mpago.la/1XQNdF8",
+
+  // --- Mail de la familia ---
+  mail: "corazondelivia@gmail.com",
+
+  // --- Video de YouTube: pegá el link completo entre las comillas.
+  //     Si queda vacío, se ve una foto ---
+  video: "",
+
+  // --- Link definitivo de la página  ---
+  pagina: "https://corazondelivia.github.io/",
+  mensajeCompartir: "Te presento a Livia: tiene 10 años, un pollito que se llama Pipi y un corazón que necesita ayuda. Conocé su historia y compartila:",
+
+  // --- Para qué es la ayuda. Un renglón por gasto ---
+  gastos: [
+    "Los medicamentos que toma todos los días",
+    "Los tanques de oxígeno",
+    "Los viáticos y las facturas que la obra social no cubre",
+  ],
+
+  // --- Gastos ya pagados con donaciones. Vacío = se muestra el compromiso ---
+  // Ejemplo:  "Remedios del mes: $00.000 (con factura)",
+  pagados: [
+  ],
+
+  // --- Novedades, la más nueva arriba. Vacío = se avisa que se cargarán acá ---
+  novedades: [
+  ],
+};

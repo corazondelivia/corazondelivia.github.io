@@ -1,0 +1,204 @@
+/* ===== LETRAS (guardadas en la carpeta "fuentes") ===== */
+@font-face { font-family: "Baloo 2"; src: url("../fuentes/baloo2.woff2") format("woff2"); font-weight: 400 800; font-display: swap; }
+@font-face { font-family: "Nunito"; src: url("../fuentes/nunito.woff2") format("woff2"); font-weight: 200 1000; font-display: swap; }
+
+/* ===== COLORES: si cambiás uno acá, cambia en toda la página ===== */
+:root {
+  --crema: #FFF9EC;
+  --azul: #1F3354;
+  --amarillo: #FFD24A;
+  --celeste: #BFE3F5;
+  --coral: #F4897B;
+  --coral-oscuro: #B83A2E;
+}
+
+/* ===== BASE ===== */
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--crema); color: var(--azul); font: 18px/1.6 "Nunito", system-ui, sans-serif; color-scheme: light; overflow-x: clip; }
+h1, h2 { font-family: "Baloo 2", "Nunito", sans-serif; font-weight: 800; line-height: 1.05; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(42px, 8vw, 68px); }
+h2 { font-size: clamp(32px, 5vw, 46px); }
+p { margin: 12px 0 0; max-width: 60ch; }
+img { display: block; max-width: 100%; height: auto; }
+/* Lo que falta completar se ve subrayado, para no publicarlo por error */
+mark { background: #fff; color: var(--coral-oscuro); font-weight: 700; padding: 0 6px; border-radius: 6px; outline: 2px dashed var(--coral-oscuro); }
+
+/* ===== BOTONES ===== */
+.botones { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.boton { text-align: center; display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 10px 26px; border-radius: 999px; color: var(--azul); font: 700 20px/1.2 "Baloo 2", sans-serif; text-decoration: none; transition: transform .15s; }
+.boton:hover { transform: translateY(-2px); }
+.boton:focus-visible { outline: 4px solid var(--azul); outline-offset: 3px; }
+.boton-principal { background: var(--amarillo); box-shadow: 0 5px 0 #DDA51E; }
+.boton-suave { background: #fff; box-shadow: 0 5px 0 #8FC3DE; }
+
+/* ===== PORTADA (primero celular) ===== */
+.portada { position: relative; isolation: isolate; overflow: hidden; background: linear-gradient(#8FD0F0, #DDF2FB 80%); padding: 36px 20px 64px; }
+.portada-texto { max-width: 560px; }
+.portada-texto p { font-size: 20px; }
+/* Mención rápida del accidente de la mamá: lleva a su sección */
+.mencion { display: flex; align-items: center; gap: 14px; margin-top: 18px; padding: 10px 18px 10px 10px; background: #fff; border-radius: 24px; box-shadow: 0 5px 0 #8FC3DE; color: var(--azul); text-decoration: none; font-size: 17px; line-height: 1.35; max-width: 534px; }
+.mencion img { flex: none; width: 60px; height: 60px; border-radius: 50%; object-fit: cover; object-position: 50% 45%; }
+.mencion:focus-visible { outline: 4px solid var(--azul); outline-offset: 3px; }
+/* Botones + foto redonda de cuando era bebé */
+.botones-y-foto { display: grid; grid-template-columns: minmax(0, 1fr) 136px; gap: 14px; align-items: center; margin-top: 22px; }
+.botones-y-foto .botones { margin: 0; flex-direction: column; align-items: stretch; }
+.botones-y-foto .boton { font-size: 18px; padding: 10px 14px; border-radius: 28px; }
+.medallon { position: relative; }
+.medallon > img:first-child { width: 100%; border-radius: 50%; border: 6px solid #fff; box-shadow: 0 6px 0 #8FC3DE; }
+.medallon-corazon { position: absolute; width: 36%; right: -4%; bottom: -8%; transform: rotate(10deg); }
+.tele { position: relative; width: min(100%, 560px); margin: 120px auto 0; }
+.video { position: relative; z-index: 1; aspect-ratio: 16 / 9; display: grid; place-items: center; background: #1F3354; border: 12px solid #fff; border-radius: 28px; box-shadow: 0 10px 0 #8FC3DE; padding: 12px; text-align: center; }
+/* Mientras no hay link de video en datos.js, se ve esta foto */
+.video img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 21%; border-radius: 16px; }
+.video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; border-radius: 16px; }
+.tele-pollito { position: absolute; z-index: 2; width: 27%; left: 7%; bottom: calc(100% - 7px); }
+.tele-corazon { position: absolute; z-index: 0; width: 24%; right: 12%; bottom: calc(100% - 22px); animation: latido 2.4s ease-in-out infinite; }
+.tele-osito { position: absolute; z-index: 2; width: 25%; right: -3%; bottom: -44px; }
+.loma { position: absolute; z-index: -1; left: -20%; right: -10%; bottom: -60px; height: 170px; border-radius: 50% 50% 0 0; background: #9BD05F; }
+.loma-atras { left: 30%; right: -50%; bottom: -20px; background: #BCE48A; }
+.nube { position: absolute; z-index: -1; width: 130px; height: 40px; border-radius: 40px; background: #fff; opacity: .85; }
+.nube::before, .nube::after { content: ""; position: absolute; border-radius: 50%; background: #fff; }
+.nube::before { width: 58px; height: 58px; left: 22px; top: -28px; }
+.nube::after { width: 42px; height: 42px; right: 24px; top: -18px; }
+.nube-a { right: -46px; top: 250px; }
+.nube-b { left: -64px; top: 46%; }
+@keyframes latido { 0%, 30%, 100% { transform: scale(1); } 10%, 22% { transform: scale(1.06); } 16% { transform: scale(1); } }
+
+/* ===== FRANJAS DE COLOR ===== */
+.franja { position: relative; padding: 52px 20px 64px; }
+.ancho { max-width: 1080px; margin: 0 auto; }
+.dos { display: grid; gap: 32px; align-items: center; }
+.dos-chico > img { width: 150px; margin: 0 auto; }
+.crema { background-color: var(--crema); }
+.celeste { background: var(--celeste); }
+.azul { background: var(--azul); color: #fff; }
+.amarillo { background: var(--amarillo); }
+.amarillo-suave { background-color: #FFF0BF; }
+.rosa { background: #F9C9D6; }
+.ola { display: block; width: 100%; height: clamp(24px, 5vw, 54px); margin-bottom: -1px; }
+/* Huellitas de colores, como las de su bata del hospital */
+.huellas { background-image: url("../img/dibujos/huellas.svg"); background-size: 340px; }
+
+/* ===== CÓMO ESTOY HOY ===== */
+h3 { font: 700 23px/1.15 "Baloo 2", sans-serif; margin: 0; }
+.tarjeta { background: #fff; border-radius: 28px; padding: 26px 24px; box-shadow: 0 8px 0 #F3DFB4; }
+.tarjeta svg { display: block; width: min(100%, 360px); margin: 12px auto 0; }
+.firma { font-weight: 700; }
+
+/* ===== QUÉ ES UN STENT ===== */
+.titulo-con-amigo { display: flex; gap: 20px; align-items: center; }
+.titulo-con-amigo img { width: 110px; flex: none; }
+.pasos { list-style: none; margin: 32px 0 0; padding: 0; display: grid; gap: 16px; counter-reset: paso; }
+.pasos li { position: relative; counter-increment: paso; background: #fff; border-radius: 24px; padding: 18px 18px 20px; }
+.pasos li::before { content: counter(paso); position: absolute; top: -10px; left: -6px; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: var(--amarillo); font: 800 22px/1 "Baloo 2", sans-serif; }
+.pasos svg { display: block; width: 100%; max-width: 320px; margin: 0 auto 12px; border-radius: 12px; }
+.pasos b { display: block; font: 700 20px/1.15 "Baloo 2", sans-serif; }
+.pasos span { display: block; margin-top: 4px; }
+.nota { margin-top: 24px; background: #E4F4FC; border-radius: 24px; padding: 22px 24px; }
+.nota p { max-width: 75ch; }
+
+/* ===== RESONANCIA ===== */
+.resonador { width: 100%; max-width: 480px; margin: 0 auto; }
+.datos { list-style: none; margin: 18px 0 0; padding: 0; display: grid; gap: 10px; }
+.datos li { background: #2E4A75; border-radius: 16px; padding: 12px 18px; }
+.datos b { color: var(--amarillo); }
+
+/* ===== ÁLBUM: foto + marco dibujado + amigo posado arriba ===== */
+.album { display: grid; gap: 40px; margin-top: 8px; }
+.marco { margin: 0; width: min(100%, 430px); justify-self: center; padding-top: 26%; }
+.cuadro { position: relative; padding: 9.46%; }        /* 9.46% = lugar que ocupa el borde dibujado */
+.foto { width: 100%; border-radius: 12px; }
+.borde { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.amigo { position: absolute; bottom: 100%; left: 9%; width: 29%; }
+.parado { margin-bottom: -7%; }
+.asomado { margin-bottom: -10%; width: 36%; }
+.colgado { margin-bottom: -13%; width: 25%; transform: rotate(-8deg); }
+.derecha { left: auto; right: 9%; }
+figcaption { background: #fff; border-radius: 20px; padding: 14px 20px; margin: 0 5%; text-align: center; box-shadow: 0 5px 0 #EFD583; }
+figcaption b { font: 700 20px/1.2 "Baloo 2", sans-serif; }
+.centrado { text-align: center; margin: 32px auto 0; }
+.collage { position: relative; aspect-ratio: 3 / 4; background: #FFE3EC; }
+.collage img { position: absolute; border: 6px solid #fff; border-radius: 8px; object-fit: cover; box-shadow: 0 4px 10px #1f335440; }
+.collage img:first-child { width: 57%; height: 76%; left: 5%; top: 6%; transform: rotate(-4deg); object-position: 50% 20%; }
+.collage img:last-child { width: 56%; height: 56%; right: 3%; bottom: 4%; transform: rotate(5deg); }
+
+/* ===== CÓMO AYUDAR ===== */
+.boton-azul { background: var(--azul); color: #fff; box-shadow: 0 5px 0 #0F1D33; }
+.boton-verde { background: #1B7A43; color: #fff; box-shadow: 0 5px 0 #0F5029; }
+.tarjeta > .boton { display: flex; margin-top: 16px; }
+.arriba { margin-top: 28px; }
+.amarillo .tarjeta { box-shadow: 0 8px 0 #DDA51E; }
+.amarillo .marco { padding-top: 60px; }
+.dato { display: grid; grid-template-columns: 1fr auto; gap: 0 12px; align-items: center; padding: 14px 0; border-bottom: 2px dashed #F3DFB4; }
+.dato span { grid-column: 1 / -1; font-size: 16px; }
+.dato b { font: 700 22px/1.25 "Baloo 2", sans-serif; overflow-wrap: anywhere; }
+.dato small { grid-column: 1 / -1; font-size: 16px; line-height: 1.45; margin-top: 4px; }
+.copiar { min-height: 48px; min-width: 104px; padding: 8px 16px; border: 0; border-radius: 999px; background: var(--amarillo); color: var(--azul); font: 700 18px/1.1 "Baloo 2", sans-serif; cursor: pointer; }
+.copiar:focus-visible, summary:focus-visible { outline: 4px solid var(--azul); outline-offset: 3px; }
+.aviso { min-height: 1.6em; font-weight: 700; }
+.lista { margin: 14px 0 0; padding-left: 22px; display: grid; gap: 10px; }
+.sub { margin: 44px 0 14px; font-size: 28px; }
+.preguntas { display: grid; gap: 12px; }
+.preguntas details { background: #fff; border-radius: 20px; padding: 4px 22px; }
+.preguntas summary { padding: 14px 0; font: 700 20px/1.25 "Baloo 2", sans-serif; cursor: pointer; }
+.preguntas p { margin: 0 0 16px; max-width: 75ch; }
+.documento { border: 2px solid #D5DEE8; border-radius: 12px; margin-bottom: 18px; }
+.numero { display: grid; grid-template-columns: auto 1fr; gap: 6px 28px; background: var(--coral-oscuro); color: #fff; border-radius: 24px; padding: 16px 22px 18px; margin: 18px 0; }
+.numero b { display: block; font: 800 56px/1 "Baloo 2", sans-serif; }
+.numero span { font: 700 21px/1.1 "Baloo 2", sans-serif; }
+.numero p { grid-column: 1 / -1; margin: 4px 0 0; font-weight: 700; line-height: 1.4; }
+.centro { text-align: center; }
+.centro > img { width: 170px; margin: 0 auto 16px; }
+.centro p { margin-inline: auto; }
+.contacto { max-width: 520px; margin: 34px auto 0; text-align: left; }
+.centro .botones { justify-content: center; }
+.centro .lista { text-align: left; list-style-position: inside; margin-bottom: 48px; }
+.flotante { position: fixed; z-index: 5; left: 16px; right: 16px; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); transition: transform .25s, visibility .25s; }
+.escondido { transform: translateY(150%); visibility: hidden; }
+
+footer { background: var(--azul); color: #fff; padding: 32px 20px 40px; font-size: 16px; }
+footer p { margin: 0 auto; max-width: 70ch; text-align: center; }
+
+/* ===== PANTALLAS MÁS ANCHAS ===== */
+@media (min-width: 680px) {
+  .flotante { left: auto; right: 24px; }
+  .botones-y-foto { grid-template-columns: minmax(0, 310px) 200px; gap: 24px; }
+  .botones-y-foto .boton { font-size: 19px; }
+  .pasos { grid-template-columns: 1fr 1fr; gap: 24px; }
+  .album { grid-template-columns: 1fr 1fr; gap: 24px 40px; align-items: center; }
+  .franja { padding: 72px 5vw 84px; }
+  .dos-chico { grid-template-columns: 220px 1fr; gap: 48px; }
+  .dos-chico > img { width: 100%; }
+  .titulo-con-amigo img { width: 170px; }
+}
+@media (min-width: 900px) {
+  .portada { display: grid; grid-template-columns: 1fr 1.15fr; gap: 48px; align-items: center; padding: 60px max(5vw, calc((100% - 1160px) / 2)) 110px; }
+  .tele { margin-top: 130px; }
+  .nube-a { right: 5%; top: 60px; }
+  .nube-b { left: 34%; top: 60px; }
+  .dos:not(.dos-chico) { grid-template-columns: 1fr 1fr; gap: 56px; }
+  .arriba:not(.dos-chico) { gap: 32px; align-items: start; }
+  .pasos { grid-template-columns: repeat(4, 1fr); }
+}
+
+/* ===== ANIMACIONES: pocas y suaves ===== */
+.tele-pollito { animation: saltito 5s ease-in-out infinite; }
+.tele-osito { transform-origin: 50% 90%; animation: hamaca 5s ease-in-out infinite; }
+.nube { animation: pasear 16s ease-in-out infinite alternate; }
+.nube-b { animation-duration: 22s; animation-direction: alternate-reverse; }
+#gracias .ancho > img { animation: saltito 5s ease-in-out infinite; }
+@keyframes saltito { 0%, 72%, 88%, 100% { translate: 0 0; } 80% { translate: 0 -10px; } 94% { translate: 0 -5px; } }
+@keyframes hamaca { 0%, 100% { rotate: -2.5deg; } 50% { rotate: 2.5deg; } }
+@keyframes pasear { from { translate: -14px 0; } to { translate: 14px 0; } }
+/* Las fotos aparecen al bajar y el amiguito se asoma después */
+.marco { transition: opacity .6s ease-out, translate .6s ease-out; }
+.marco .amigo { transition: scale .45s .35s cubic-bezier(.3, 1.6, .6, 1); transform-origin: 50% 100%; }
+.marco.espera { opacity: 0; translate: 0 26px; }
+.marco.espera .amigo { scale: .3; }
+/* Corazoncitos al copiar un dato */
+.volando { position: fixed; z-index: 9; width: 24px; margin: -12px; pointer-events: none; animation: volar 1.1s ease-out forwards; }
+@keyframes volar { to { translate: var(--x) -90px; opacity: 0; } }
+
+/* Si la persona pidió menos movimiento en su celular, lo respetamos */
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { animation: none !important; transition: none !important; } }

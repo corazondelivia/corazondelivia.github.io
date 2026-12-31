@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <title>La historia de Livia</title>
+  <meta name="claude:search" content="Página solidaria ilustrada con un pollito pintadito, un osito de peluche y un corazón. Cuenta la historia de una nena con una cardiopatía congénita, con fotos en marcos dibujados y gráficos que explican un stent y una resonancia.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Mientras está en construcción, le pedimos a Google que no la muestre. Se saca al publicar. -->
+  <meta name="robots" content="noindex">
+  <!-- Vista previa al compartir el link por WhatsApp o redes -->
+  <meta name="description" content="Tengo 10 años, un pollito que se llama Pipi y un corazón que necesita un poco de ayuda. Conocé mi historia.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:title" content="¡Hola! Soy Livia">
+  <meta property="og:description" content="Tengo 10 años, un pollito que se llama Pipi y un corazón que necesita un poco de ayuda. Conocé mi historia.">
+  <meta property="og:url" content="https://corazondelivia.github.io/">
+  <meta property="og:image" content="https://corazondelivia.github.io/img/compartir.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="img/dibujos/corazon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- ========== 1. PORTADA CON VIDEO ========== -->
+  <header class="portada">
+    <span class="nube nube-a" aria-hidden="true"></span>
+    <span class="nube nube-b" aria-hidden="true"></span>
+    <div class="portada-texto">
+      <h1>¡Hola! Soy Livia</h1>
+      <p>Tengo 10 años, un pollito que se llama Pipi y un corazón que necesita un poco de ayuda.</p>
+      <a class="mencion" href="#mama">
+        <img src="img/fotos/12-con-mama.jpg" width="720" height="977" alt="Livia con su mamá">
+        <span><b>Mi mamá tuvo un accidente de tránsito</b> y todavía no se recupera. <u>Ver más</u></span>
+      </a>
+      <div class="botones-y-foto">
+      <div class="botones">
+        <a class="boton boton-principal" href="#ayudar">Tocá acá para saber cómo ayudar</a>
+        <a class="boton boton-suave" href="#album">Tocá acá para ver mi historia</a>
+        <a class="boton boton-verde" data-link="compartir" target="_blank" rel="noopener">Compartí mi historia</a>
+      </div>
+        <div class="medallon">
+          <img src="img/fotos/02-bebe-portada.jpg" width="520" height="520" alt="Livia de bebé en el hospital, con cables y un juguete de colores en la mano">
+          <img class="medallon-corazon" src="img/dibujos/corazon.svg" width="320" height="310" alt="">
+        </div>
+      </div>
+    </div>
+    <div class="tele">
+      <img class="tele-pollito" src="img/dibujos/pollito.svg" width="400" height="420" alt="Pipi, el pollito pintadito de Livia">
+      <img class="tele-corazon" src="img/dibujos/corazon.svg" width="320" height="310" alt="Un corazón sonriente con una curita">
+      <!-- VIDEO: cuando esté el link, pegalo en js/datos.js y aparece solo -->
+      <div class="video" id="video"><img src="img/fotos/10-manos-corazon.jpg" width="721" height="961" alt="Livia hace un corazón con las manos"></div>
+      <img class="tele-osito" src="img/dibujos/osito.svg" width="400" height="480" alt="El osito de peluche de Livia, con estetoscopio">
+    </div>
+    <div class="loma loma-atras" aria-hidden="true"></div>
+    <div class="loma" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <!-- ========== 2. CÓMO ESTOY HOY ========== -->
+    <section id="hoy" class="franja crema huellas">
+      <div class="ancho dos">
+        <div>
+          <h2>Cómo estoy hoy</h2>
+          <div class="numero">
+            <div><b>4</b> <span>cirugías</span></div>
+            <div><b>7</b> <span>cateterismos</span></div>
+            <p>en mis 10 añitos. En un cateterismo, los médicos llegan al corazón con un cañito muy fino.</p>
+          </div>
+          <p>Nací con una cardiopatía congénita que se llama <b>tetralogía de Fallot</b>. De bebé me operaron del corazón. Después, a los 2 años, me pusieron unos tubitos en una arteria, que se llaman <b>stents</b>. Yo crecí, pero ellos no crecen solos.</p>
+          <p>Ahora me tienen que <b>cambiar el stent</b> y hacerme <b>resonancias</b>, para ver cómo están mis pulmones.</p>
+          <p>Cuando estén los resultados, los doctores van a decidir cómo seguimos.</p>
+        </div>
+        <aside class="tarjeta">
+          <h3>Lo que nos dijeron los médicos</h3>
+          <svg viewBox="0 0 360 290" role="img" aria-label="De cada 10 gotas de sangre, 9 van al pulmón derecho y 1 al izquierdo.">
+            <defs><path id="pul" d="M150 52C118 40 84 84 66 134c-12 36-14 72 0 82 16 10 48-8 78-8 14 0 18-10 18-24V74c0-12-4-20-12-22z"/></defs>
+            <path d="M180 14v48" stroke="#D93B4B" stroke-width="24" stroke-linecap="round"/>
+            <path d="M178 60c0 22-10 32-26 38" fill="none" stroke="#D93B4B" stroke-width="20" stroke-linecap="round"/>
+            <path d="M184 60c0 22 10 32 28 38" fill="none" stroke="#D93B4B" stroke-width="5" stroke-linecap="round"/>
+            <g fill="#FBE0DA" stroke="#F4897B" stroke-width="4"><use href="#pul"/><use href="#pul" transform="translate(360 0) scale(-1 1)"/></g>
+            <g fill="#D93B4B"><path transform="translate(130 84)" d="M0-15C9-3 12 3 12 8a12 12 0 0 1-24 0c0-5 3-11 12-23z"/><path transform="translate(106 112)" d="M0-15C9-3 12 3 12 8a12 12 0 0 1-24 0c0-5 3-11 12-23z"/><path transform="translate(136 124)" d="M0-15C9-3 12 3 12 8a12 12 0 0 1-24 0c0-5 3-11 12-23z"/><path transform="translate(88 146)" d="M0-15C9-3 12 3 12 8a12 12 0 0 1-24 0c0-5 3-11 12-23z"/><path transform="translate(114 152)" d="M0-15C9-3 12 3 12 8a12 12 0 0 1-24 0c0-5 3-11 12-23z"/><path transform="translate(78 184)" d="M0-15C9-3 12 3 12 8a12 12 0 0 1-24 0c0-5 3-11 12-23z"/><path transform="translate(104 192)" d="M0-15C9-3 12 3 12 8a12 12 0 0 1-24 0c0-5 3-11 12-23z"/><path transform="translate(134 186)" d="M0-15C9-3 12 3 12 8a12 12 0 0 1-24 0c0-5 3-11 12-23z"/><path transform="translate(138 155)" d="M0-15C9-3 12 3 12 8a12 12 0 0 1-24 0c0-5 3-11 12-23z"/><path transform="translate(252 150)" d="M0-15C9-3 12 3 12 8a12 12 0 0 1-24 0c0-5 3-11 12-23z"/></g>
+            <g font-family="Nunito, sans-serif" font-weight="800" fill="#1F3354" text-anchor="middle" font-size="16"><text x="102" y="244">Pulmón derecho</text><text x="258" y="244">Pulmón izquierdo</text><g font-family="'Baloo 2', sans-serif" font-size="30"><text x="102" y="276">90 %</text><text x="258" y="276">10 %</text></g></g>
+          </svg>
+          <p>Su resonancia mostró que al pulmón izquierdo le llega solo el <b>10 % de la sangre</b>: de cada 10 gotas, una. Existe el riesgo de que lo pierda. Por eso son tan importantes los próximos estudios.</p>
+          <p class="firma">Romina, su mamá</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ========== 3. CÓMO AYUDAR (los datos se cambian en js/datos.js) ========== -->
+    <svg class="ola" style="background:#FFF9EC" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30C100 0 200 0 300 30S500 60 600 30 800 0 900 30s200 30 300 0V61H0z" fill="#FFD24A"/></svg>
+    <section id="ayudar" class="franja amarillo">
+      <div class="ancho">
+        <h2>Cómo ayudar</h2>
+        <p>Cada aporte cuenta. Vos decidís cuánto, según lo que puedas. Y si hoy no podés, compartir mi historia también me ayuda un montón.</p>
+        <div class="dos arriba">
+          <div class="tarjeta">
+            <h3>Con Mercado Pago o desde tu banco</h3>
+            <div class="dato"><span>Alias</span><b data-dato="alias"></b><button class="copiar" type="button" data-copiar="alias">Copiar</button></div>
+            <div class="dato"><span>CVU</span><b data-dato="cvu"></b><button class="copiar" type="button" data-copiar="cvu">Copiar</button></div>
+            <div class="dato"><span>A nombre de</span><b data-dato="titular"></b><small>Es la mamá de Livia. Antes de confirmar, fijate que aparezca este nombre. Si no coincide, no transfieras.</small></div>
+            <a class="boton boton-azul" data-link="mercadoPago" target="_blank" rel="noopener">Abrir Mercado Pago</a>
+            <a class="boton boton-verde" data-link="compartir" target="_blank" rel="noopener">Compartí mi historia</a>
+            <p class="aviso" role="status" aria-live="polite"></p>
+          </div>
+          
+      <figure class="marco">
+        <div class="cuadro">
+          <img class="foto" src="img/fotos/14-sonrisa-pollito.jpg" width="638" height="960" loading="lazy" alt="Livia sonríe con un pollito clarito en brazos">
+          <img class="borde" src="img/marcos/14-sol.svg" alt="">
+          <img class="amigo parado" src="img/dibujos/pollito-capa.svg" alt="">
+        </div>
+        <figcaption><b>¡Gracias por ayudarme!</b> Te mandamos un abrazo, el pollito y yo.</figcaption>
+      </figure>
+        </div>
+        <div class="dos arriba">
+          <div class="tarjeta">
+            <h3>Para qué es la ayuda</h3>
+            <ul class="lista" id="gastos"></ul>
+          </div>
+          <div class="tarjeta">
+            <h3>En qué se usó cada aporte</h3>
+            <ul class="lista" id="pagados"></ul>
+          </div>
+        </div>
+        <h3 class="sub">Preguntas que nos pueden hacer</h3>
+        <div class="preguntas">
+          <details><summary>¿Quién recibe la plata?</summary><p>La mamá de Livia, en su cuenta de Mercado Pago. El nombre que ves al transferir es <b data-dato="titular"></b>.</p></details>
+          <details><summary>¿No lo cubre la obra social?</summary><p>Livia tiene obra social, que ya autorizó tratamientos, traslados y alojamiento. La ayuda es para lo que no cubre: viáticos, facturas, tanques de oxígeno y medicamentos.</p></details>
+          <details><summary>¿Cómo sé que es real?</summary><p>Este es un resumen de una de sus internaciones. Tapamos los datos personales para cuidarla.</p><img class="documento" src="img/fotos/documento-tapado.png" width="1240" height="528" loading="lazy" alt="Resumen de internación, con los datos personales tapados"></details>
+          <details><summary>¿Hay un mínimo para donar?</summary><p>No. Cada uno decide cuánto aportar, según su posibilidad.</p></details>
+          <details><summary>¿Qué pasa si se junta más de lo necesario?</summary><p>Lo guardamos para los próximos estudios y tratamientos de Livia, y lo contamos en Novedades.</p></details>
+        </div>
+        <div class="botones"><a class="boton boton-suave" href="#contacto">¿Tenés otra duda? Escribinos</a></div>
+      </div>
+    </section>
+
+    <!-- ========== 4. ÁLBUM: de más chiquita a más grande ========== -->
+    <svg class="ola" style="background:#FFD24A" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30C100 0 200 0 300 30S500 60 600 30 800 0 900 30s200 30 300 0V61H0z" fill="#FFF0BF"/></svg>
+    <section id="album" class="franja amarillo-suave huellas">
+      <div class="ancho">
+        <h2>Mi historia en fotos</h2>
+        <p>De más chiquita a más grande. Buscá a mis amigos arriba de cada marco.</p>
+        <div class="album">
+      <figure class="marco">
+        <div class="cuadro">
+          <img class="foto" src="img/fotos/01-bebe.jpg" width="900" height="1600" loading="lazy" alt="Livia bebé, con una bigotera de oxígeno, mira a la cámara">
+          <img class="borde" src="img/marcos/01-nubes.svg" alt="">
+          <img class="amigo colgado" src="img/dibujos/corazon.svg" alt="">
+        </div>
+        <figcaption><b>Así empecé.</b> De bebé me operaron del corazón por primera vez.</figcaption>
+      </figure>
+      <figure class="marco">
+        <div class="cuadro">
+          <img class="foto" src="img/fotos/02-bebe-juguete.jpg" width="900" height="1600" loading="lazy" alt="Livia bebé en el hospital, jugando con un juguete de colores">
+          <img class="borde" src="img/marcos/02-juguete.svg" alt="">
+          <img class="amigo asomado" src="img/dibujos/osito-asomado.svg" alt="">
+        </div>
+        <figcaption><b>Hasta en el hospital quería jugar.</b> Con cables y todo, ¡mirá qué concentrada!</figcaption>
+      </figure>
+      <figure class="marco">
+        <div class="cuadro">
+          <img class="foto" src="img/fotos/03-peluche.jpg" width="900" height="1600" loading="lazy" alt="Livia chiquita, abrazada a un osito de peluche blanco con ropa rosa">
+          <img class="borde" src="img/marcos/03-peluche.svg" alt="">
+          <img class="amigo asomado" src="img/dibujos/osito-asomado.svg" alt="">
+        </div>
+        <figcaption><b>Mi osito me acompaña.</b> No tiene nombre, pero todavía lo tengo.</figcaption>
+      </figure>
+      <figure class="marco">
+        <div class="cuadro">
+          <img class="foto" src="img/fotos/04-superheroina.jpg" width="344" height="508" loading="lazy" alt="Livia sonríe disfrazada de superheroína">
+          <img class="borde" src="img/marcos/04-capa.svg" alt="">
+          <img class="amigo parado" src="img/dibujos/pollito-capa.svg" alt="">
+        </div>
+        <figcaption><b>¡Un día fui superheroína!</b> Pipi, mi pollito, también quiso una capa.</figcaption>
+      </figure>
+      <figure class="marco">
+        <div class="cuadro">
+          <img class="foto" src="img/fotos/05-consultorio.jpg" width="900" height="1200" loading="lazy" alt="Livia en un consultorio, con un moño rojo en el pelo">
+          <img class="borde" src="img/marcos/05-latido.svg" alt="">
+          <img class="amigo asomado" src="img/dibujos/osito-asomado.svg" alt="">
+        </div>
+        <figcaption><b>Con mi moño rojo,</b> en el consultorio.</figcaption>
+      </figure>
+      <figure class="marco">
+        <div class="cuadro">
+          <img class="foto" src="img/fotos/06-trenzas.jpg" width="720" height="698" loading="lazy" alt="Livia sonríe con trenzas y un buzo rosa en un consultorio">
+          <img class="borde" src="img/marcos/06-trenzas.svg" alt="">
+          <img class="amigo colgado derecha" src="img/dibujos/corazon.svg" alt="">
+        </div>
+        <figcaption><b>Me gusta hacerme trenzas.</b> Al lado está el aparato que mira mi corazón por dentro.</figcaption>
+      </figure>
+      <figure class="marco">
+        <div class="cuadro">
+          <img class="foto" src="img/fotos/07-pollito.jpg" width="900" height="1199" loading="lazy" alt="Livia se ríe con su pollito gris parado en la cabeza">
+          <img class="borde" src="img/marcos/07-nido.svg" alt="">
+          <img class="amigo parado" src="img/dibujos/pollito.svg" alt="">
+        </div>
+        <figcaption><b>Este es Pipi, mi pollito.</b> A veces se cree que es un sombrero.</figcaption>
+      </figure>
+      <figure class="marco">
+        <div class="cuadro">
+          <img class="foto" src="img/fotos/08-gallina.jpg" width="900" height="1196" loading="lazy" alt="Livia abraza a su pollito, ya grande y de color colorado">
+          <img class="borde" src="img/marcos/08-flores.svg" alt="">
+          <img class="amigo parado derecha" src="img/dibujos/pollito.svg" alt="">
+        </div>
+        <figcaption><b>¡Este también es Pipi!</b> Creció y cambió de color. Yo también crecí.</figcaption>
+      </figure>
+      <figure class="marco">
+        <div class="cuadro">
+          <div class="foto collage">
+            <img src="img/fotos/09-pintando.jpg" width="899" height="1599" loading="lazy" alt="Livia pinta un dibujo, con cofia y bata de hospital">
+            <img src="img/fotos/10-manos-corazon.jpg" width="721" height="961" loading="lazy" alt="Livia intenta hacer un corazón con las manos">
+          </div>
+          <img class="borde" src="img/marcos/09-lapices.svg" alt="">
+          <img class="amigo colgado" src="img/dibujos/corazon.svg" alt="">
+        </div>
+        <figcaption><b>Intentando hacer un corazón.</b> Fue antes de un procedimiento en mi corazón. Mientras esperaba, pinté.</figcaption>
+      </figure>
+      <figure class="marco">
+        <div class="cuadro">
+          <img class="foto" src="img/fotos/11-descansando.jpg" width="899" height="1599" loading="lazy" alt="Livia descansa en una cama de hospital">
+          <img class="borde" src="img/marcos/11-suenos.svg" alt="">
+          <img class="amigo asomado" src="img/dibujos/osito-asomado.svg" alt="">
+        </div>
+        <figcaption><b>También hay días de descansar.</b> Con mi bata de huellitas de colores.</figcaption>
+      </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 5. MI MAMÁ ========== -->
+    <svg class="ola" style="background:#FFF0BF" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30C100 0 200 0 300 30S500 60 600 30 800 0 900 30s200 30 300 0V61H0z" fill="#F9C9D6"/></svg>
+    <section id="mama" class="franja rosa">
+      <div class="ancho">
+        <h2>Mi mamá y yo</h2>
+        <p>Un día mi mamá tuvo un accidente de tránsito, y todavía no se recupera.</p>
+        <div class="album">
+      <figure class="marco">
+        <div class="cuadro">
+          <img class="foto" src="img/fotos/12-con-mama.jpg" width="720" height="977" loading="lazy" alt="Livia y su mamá sonríen juntas en una selfie">
+          <img class="borde" src="img/marcos/12-corazones.svg" alt="">
+          <img class="amigo colgado" src="img/dibujos/corazon.svg" alt="">
+        </div>
+        <figcaption><b>Ella y yo, juntas.</b> En las buenas y en las difíciles.</figcaption>
+      </figure>
+      <figure class="marco">
+        <div class="cuadro">
+          <img class="foto" src="img/fotos/13-mama-accidente.jpg" width="512" height="490" loading="lazy" alt="La mamá de Livia sentada en un sillón, con el brazo enyesado después del accidente">
+          <img class="borde" src="img/marcos/13-lluvia.svg" alt="">
+          <img class="amigo asomado" src="img/dibujos/osito-asomado.svg" alt="">
+        </div>
+        <figcaption><b>Ese día, la que necesitó que la cuidaran fue ella.</b> Me dolió verla así. Con un brazo enyesado, hasta lo más simple cuesta.</figcaption>
+      </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 6. QUÉ ES UN STENT ========== -->
+    <svg class="ola" style="background:#F9C9D6" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30C100 0 200 0 300 30S500 60 600 30 800 0 900 30s200 30 300 0V61H0z" fill="#BFE3F5"/></svg>
+    <section id="stent" class="franja celeste">
+      <div class="ancho">
+        <div class="titulo-con-amigo">
+          <img src="img/dibujos/osito.svg" width="400" height="480" alt="">
+          <div>
+            <h2>¿Qué es un stent?</h2>
+            <p>Es un tubito de malla de metal, finito como un resorte. Se pone adentro de una arteria angosta para mantenerla abierta y que la sangre pase mejor.</p>
+          </div>
+        </div>
+        <ol class="pasos">
+          <li>
+            <svg viewBox="0 0 260 130" aria-hidden="true"><path d="M0 28C70 28 90 50 130 50s60-22 130-22v74c-70 0-90-22-130-22S70 102 0 102z" fill="#F9B0A5" stroke="#D9584A" stroke-width="7"/><g fill="#D93B4B"><circle cx="30" cy="54" r="9"/><circle cx="54" cy="76" r="9"/><circle cx="82" cy="58" r="9"/><circle cx="106" cy="66" r="9"/><circle cx="196" cy="66" r="9"/></g></svg>
+            <b>La arteria es angosta</b><span>Pasa poca sangre.</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 260 130" aria-hidden="true"><path d="M0 28h260v74H0z" fill="#F9B0A5"/><path d="M0 28h260M0 102h260" stroke="#D9584A" stroke-width="7"/><g fill="#D93B4B"><circle cx="24" cy="52" r="9"/><circle cx="100" cy="56" r="9"/><circle cx="130" cy="78" r="9"/><circle cx="168" cy="54" r="9"/><circle cx="232" cy="74" r="9"/></g><path id="malla" d="M62 34l17 31-17 31m34-62L79 65l17 31m0-62 17 31-17 31m34-62-17 31 17 31m0-62 17 31-17 31m34-62-17 31 17 31m0-62 17 31-17 31m34-62-17 31 17 31M62 34h136M62 96h136" fill="none" stroke="#4A6384" stroke-width="4" stroke-linejoin="round"/></svg>
+            <b>El stent la abre</b><span>La sangre pasa mejor.</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 260 130" aria-hidden="true"><path d="M0 10h44c26 0 24 28 50 28h72c26 0 24-28 50-28h44v110h-44c-26 0-24-28-50-28H94c-26 0-24 28-50 28H0z" fill="#F9B0A5"/><path d="M0 10h44c26 0 24 28 50 28h72c26 0 24-28 50-28h44M0 120h44c26 0 24-28 50-28h72c26 0 24 28 50 28h44" fill="none" stroke="#D9584A" stroke-width="7"/><g transform="translate(26 13) scale(.8)"><use href="#malla"/></g><g fill="#D93B4B"><circle cx="20" cy="42" r="9"/><circle cx="40" cy="84" r="9"/><circle cx="18" cy="70" r="9"/><circle cx="130" cy="65" r="9"/><circle cx="236" cy="62" r="9"/></g></svg>
+            <b>El cuerpo crece</b><span>El stent no, y queda chico.</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 260 130" aria-hidden="true"><path d="M0 14h260v102H0z" fill="#F9B0A5"/><path d="M0 14h260M0 116h260" stroke="#D9584A" stroke-width="7"/><path d="M0 65h260" stroke="#1F3354" stroke-width="6"/><rect x="66" y="26" width="128" height="78" rx="34" fill="#FFD24A" opacity=".95"/><g transform="translate(-22 -21) scale(1.17 1.33)"><use href="#malla"/></g></svg>
+            <b>Hay que agrandarlo o cambiarlo</b><span>Un globito lo ensancha desde adentro.</span>
+          </li>
+        </ol>
+        <div class="nota">
+          <h3>¿Cómo se hace?</h3>
+          <p>Muchas veces los médicos entran por un vaso sanguíneo con un cañito muy fino, el <b>catéter</b>. Lo guían hasta el stent y ahí inflan un globito para agrandarlo. Si ya no se puede agrandar más, los médicos evalúan otras opciones. En el caso de Livia, el camino lo define su equipo médico.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 7. LA RESONANCIA ========== -->
+    <section id="resonancia" class="franja azul">
+      <div class="ancho dos">
+        <svg class="resonador" viewBox="0 0 460 330" role="img" aria-label="Dibujo de un osito acostado que entra a un resonador, mientras un pollito mira">
+          <rect x="30" y="284" width="410" height="14" rx="7" fill="#16263F"/>
+          <rect x="190" y="26" width="236" height="262" rx="52" fill="#F4FAFD"/><path d="M374 26c30 0 52 24 52 52v158c0 30-22 52-52 52h-30c30 0 46-22 46-52V78c0-28-16-52-46-52z" fill="#CFE2EC"/>
+          <circle cx="296" cy="150" r="84" fill="#BFE3F5"/><circle cx="296" cy="150" r="66" fill="#1F3354"/>
+          <g fill="none" stroke="#FFD24A" stroke-width="5" stroke-linecap="round" stroke-dasharray="3 13"><circle cx="296" cy="150" r="75"/></g>
+          <path d="M60 196h236v24H60z" fill="#8FC3DE"/><path d="M90 220h50v66H90z" fill="#6FA9C8"/>
+          <image href="img/dibujos/osito.svg" x="112" y="28" width="150" height="180" transform="rotate(90 187 118)"/>
+          <image href="img/dibujos/pollito.svg" x="16" y="96" width="98" height="103"/>
+          <circle cx="396" cy="252" r="9" fill="#6DB34F"/><path d="M350 48h34" stroke="#F4897B" stroke-width="8" stroke-linecap="round"/>
+        </svg>
+        <div>
+          <h2>¿Y la resonancia?</h2>
+          <p>Es una máquina grande, con forma de túnel, que saca fotos del cuerpo por dentro. Hace mucho ruido, pero no duele.</p>
+          <ul class="datos">
+            <li><b>Usa imanes,</b> no rayos X.</li>
+            <li><b>Muestra</b> cómo están el corazón y las arterias.</li>
+            <li><b>Mide</b> cuánta sangre le llega a cada pulmón.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 8. NOVEDADES (se cargan en js/datos.js) ========== -->
+    <section id="novedades" class="franja crema huellas">
+      <div class="ancho dos dos-chico">
+        <img src="img/dibujos/osito.svg" width="400" height="480" alt="">
+        <div class="tarjeta">
+          <h2>Novedades</h2>
+          <ul class="lista" id="lista-novedades"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 9. GRACIAS ========== -->
+    <svg class="ola" style="background:#FFF9EC" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30C100 0 200 0 300 30S500 60 600 30 800 0 900 30s200 30 300 0V61H0z" fill="#F9C9D6"/></svg>
+    <section id="gracias" class="franja rosa">
+      <div class="ancho centro">
+        <img src="img/dibujos/pollito.svg" width="400" height="420" alt="">
+        <h2>¡Gracias de corazón!</h2>
+        <p>Gracias por leer mi historia hasta acá. Gracias si pudiste ayudar, si la compartiste o si pensaste un ratito en mí.</p>
+        <p>Y gracias a los médicos, enfermeras y a todos los que me cuidan. Con cariño, <b>Livia, su familia y Pipi</b>.</p>
+        <div class="botones"><a class="boton boton-verde" data-link="compartir" target="_blank" rel="noopener">Compartí mi historia</a><a class="boton boton-principal" href="#ayudar">Quiero ayudar</a></div>
+        <div class="tarjeta contacto" id="contacto">
+          <h3>Contactate con mi familia</h3>
+          <p>Si tenés dudas o querés mandarme un mensajito, escribinos. Te contesta alguien de mi familia apenas pueda.</p>
+          <div class="dato"><span>Mail</span><b data-dato="mail"></b><button class="copiar" type="button" data-copiar="mail">Copiar</button></div>
+          <a class="boton boton-azul" data-link="contacto">Escribir un mail</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <a class="boton boton-principal flotante" href="#ayudar">Quiero ayudar</a>
+  <footer>
+    <p>Esta historia la escribimos en familia. La información sobre el stent y la resonancia es general y no reemplaza la palabra de los médicos.</p>
+  </footer>
+
+  <script src="js/datos.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
