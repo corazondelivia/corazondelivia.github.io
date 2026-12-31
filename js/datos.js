@@ -23,8 +23,8 @@ const DATOS = {
 
   // --- Para qué es la ayuda. Un renglón por gasto ---
   gastos: [
-    "Los medicamentos que toma todos los días y su leche: hace varios meses que no nos los entregan",
-    "Los tanques de oxígeno",
+    "Los medicamentos que toma todos los días y su leche: hace varios meses que no nos los entregan y los tenemos que comprar",
+    "Los tanques de oxígeno, que también pagamos nosotros",
     "Los pasajes: los compra primero mi mamá, y el reintegro de la obra social demora",
     "Los viáticos y las facturas",
   ],
