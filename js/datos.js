@@ -23,10 +23,10 @@ const DATOS = {
 
   // --- Para qué es la ayuda. Un renglón por gasto ---
   gastos: [
-    "Los medicamentos que toma todos los días",
+    "Los medicamentos que toma todos los días y su leche: hace varios meses que no nos los entregan",
     "Los tanques de oxígeno",
-    "Los pasajes: los paga primero mi mamá y la obra social se los reintegra después",
-    "Los viáticos y las facturas que la obra social no cubre",
+    "Los pasajes: los compra primero mi mamá, y el reintegro de la obra social demora",
+    "Los viáticos y las facturas",
   ],
 
   // --- Gastos ya pagados con donaciones. Vacío = se muestra el compromiso ---
