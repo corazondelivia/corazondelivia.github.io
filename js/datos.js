@@ -25,6 +25,7 @@ const DATOS = {
   gastos: [
     "Los medicamentos que toma todos los días",
     "Los tanques de oxígeno",
+    "Los pasajes: los paga primero mi mamá y la obra social se los reintegra después",
     "Los viáticos y las facturas que la obra social no cubre",
   ],
 
