@@ -36,7 +36,7 @@ const DATOS = {
 
   // --- Novedades, la más nueva arriba. Vacío = se avisa que se cargarán acá ---
   novedades: [
-    "¡Tenemos novedades! Mi médico me pidió una resonancia del corazón y una internación. Ya tengo turnos con varios especialistas en Buenos Aires, así que pronto vuelvo a viajar con mi mamá.",
+    "¡Tenemos novedades! Mi médico me pidió una resonancia del corazón y una internación, y también me van a hacer un cateterismo. Ya tengo turnos con varios especialistas en Buenos Aires, así que pronto vuelvo a viajar con mi mamá.",
     "Gracias a ustedes ya juntamos $522.503. Esa plata es para este viaje, mis remedios, mi leche y el oxígeno. Vamos a mostrar acá cada gasto, con su comprobante.",
     "¡Gracias por acompañarme! Pipi y yo les mandamos un abrazo.",
   ],
