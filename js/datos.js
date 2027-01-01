@@ -36,6 +36,8 @@ const DATOS = {
 
   // --- Novedades, la más nueva arriba. Vacío = se avisa que se cargarán acá ---
   novedades: [
-    "¡Gracias! En el primer balance ya juntamos $522.503 entre todos. Esa plata es para mis remedios, mi leche, el oxígeno y los viajes. Vamos a mostrar acá cada gasto, con su comprobante.",
+    "¡Tenemos novedades! Mi médico me pidió una resonancia del corazón y una internación. Ya tengo turnos con varios especialistas en Buenos Aires, así que pronto vuelvo a viajar con mi mamá.",
+    "Gracias a ustedes ya juntamos $522.503. Esa plata es para este viaje, mis remedios, mi leche y el oxígeno. Vamos a mostrar acá cada gasto, con su comprobante.",
+    "¡Gracias por acompañarme! Pipi y yo les mandamos un abrazo.",
   ],
 };
